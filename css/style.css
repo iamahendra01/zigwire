@@ -107,3 +107,5 @@ header .logo{height:44px}footer .logo{height:46px}
 .founder{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0 28px;padding:24px;background:#173052;color:#fff;border-radius:14px;border-left:6px solid #f5b301}
 .founder>span{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:#f5b301;color:#173052;font:700 1.8rem Sora,sans-serif}
 .founder>div{flex:1;min-width:200px}.founder h3{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:4px}.founder p{margin:4px 0}
+
+#box img{max-height:45vh;width:100%;object-fit:contain}

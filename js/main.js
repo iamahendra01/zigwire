@@ -46,7 +46,7 @@ document.addEventListener('click',e=>{
  const {svc,sask,view,ask,full,cap,go}=t.dataset;
  if(t.closest('#filters'))render(t.textContent);
  if(go)render(go);
- if(svc){const [f,n,d,l]=services[svc];show(`<img src="images/services/${f}.jpg" alt="${n}"><h3>${n}</h3><p>${d}</p><ul class="pts">${l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="row"><button class="btn" data-sask="${svc}">Enquire Now</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/917070589359?text=${encodeURIComponent('Hi ZIGWIRE, I want details of '+n)}">WhatsApp</a></div>`)}
+ if(svc){const [f,n,d,l]=services[svc];show(`<img src="images/services/${f}.webp" alt="${n}"><h3>${n}</h3><p>${d}</p><ul class="pts">${l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="row"><button class="btn" data-sask="${svc}">Enquire Now</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/917070589359?text=${encodeURIComponent('Hi ZIGWIRE, I want details of '+n)}">WhatsApp</a></div>`)}
  if(sask){const n=services[sask][1];box.close();if(form){form.Category.value=n;form.Message.value='Enquiry for '+n;$('#enquiry').scrollIntoView()}else location.href='contact.html#enquiry'}
  if(view){const p=items[view];show(`<img src="images/${p[0]}.webp" alt="${p[1]}"><h3>${p[1]}</h3><p>${p[2]}. ${p[3]}</p><p>Sizes, lengths, finish and availability: please enquire.</p><div class="row"><button class="btn" data-ask="${view}">Enquire Now</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/917070589359?text=${encodeURIComponent('Hi ZIGWIRE, I want details of '+p[1])}">WhatsApp</a></div>`)}
  if(ask)enquire(ask);
