@@ -1,4 +1,4 @@
-:root{--k:#0B0B0D;--w:#fff;--b:#2563EB;--g:#F4F5F7}
+:root{--k:#0B0B0D;--w:#FBF5E4;--g:#F4ECD6;--b:#2563EB}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:68px}
 body{font:400 16px/1.6 Manrope,sans-serif;color:var(--k);background:var(--w);overflow-x:hidden}
@@ -74,3 +74,9 @@ nav a.active{color:var(--b)}.feat+.feat{margin-top:56px}.feat img{width:100%}.fe
   }
   footer > p.wrap { padding-right: 60px; }
 }
+
+header, nav, table, .tiles article, #filters button, .body .alt {
+  background-color: var(--w);
+}
+#filters button.on { background-color: var(--k); }
+@media (min-width: 1024px) { nav { background: none; } }
