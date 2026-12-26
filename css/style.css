@@ -80,3 +80,15 @@ header, nav, table, .tiles article, #filters button, .body .alt {
 }
 #filters button.on { background-color: var(--k); }
 @media (min-width: 1024px) { nav { background: none; } }
+/* image hover zoom */
+.tiles img, .split > img {
+  transition: transform .5s ease, opacity .6s;
+}
+.tiles article:hover img { transform: scale(1.08); }
+.split > img:hover { transform: scale(1.04); }
+
+/* mobile par tap karne par zoom */
+.tiles article:active img,
+.split > img:active,
+.card:active .pic img,
+.shot:active img { transform: scale(1.06); }
